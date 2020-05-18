@@ -1,0 +1,1 @@
+Honestly, I hated this project. I loved learning about how the internet works, but I really didn't care for working with other people. 
