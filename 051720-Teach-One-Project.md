@@ -1,1 +1,1 @@
-Honestly, I hated this project. I loved learning about how the internet works, but I really didn't care for working with other people. 
+I loved learning about how the internet works, but it was challenging to create a product for a younger audience, especially without having anyone in that target to get feedback from.
